@@ -13,7 +13,7 @@ The repository includes the data ingestion scripts, the training pipeline, the s
 ## Technical Stack
 
 * Language: Python 3
-* Core Libraries: Specified in `requirements.txt` ().
+* Core Libraries: Specified in `requirements.txt` (pandas, scikit-learn, joblib, xgboost, seaborn).
 * Containerization: Docker
 
 ---
